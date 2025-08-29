@@ -9,6 +9,7 @@ I'm Zanghyeoun Shim, currently pursuing a Bachelor's in Electrical and Computer 
 
 
 ## 🛠️ Skills & Technologies
+- Hardware : PCB Design(Altium Desinger)
 - Embedded Systems: ARM Cortex-M4, STM32CubeIDE, Arduino
 - Programming: C/C++, Python
 - Tools & Libraries: 
