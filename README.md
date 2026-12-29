@@ -12,7 +12,7 @@ I'm Zanghyeoun Shim, currently pursuing a Bachelor's in Electrical and Computer 
 - Hardware : PCB Design(Altium Desinger)
 - Embedded Systems: ARM Cortex-M4, STM32CubeIDE, Arduino
 - Programming: C/C++, Python
-- Tools & Libraries: 
+- Tools & Libraries: Altium Designer, LTspice, AI/AX(Claude Code, Codex)
 
 ## 🌟 Projects
 
@@ -21,4 +21,3 @@ I'm Zanghyeoun Shim, currently pursuing a Bachelor's in Electrical and Computer 
 - [LinkedIn](https://www.linkedin.com/in/zshim0322/)
 - [Instagram](https://www.instagram.com/heart_hyeoun/)
 - [Blog](https://coolest-tomato.github.io/)
-- Email: zhanghyeoun1@gmail.com
