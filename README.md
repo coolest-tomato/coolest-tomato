@@ -3,7 +3,7 @@
 ### [Resume](https://1drv.ms/b/s!Al6hwrbEx32GgQEdmkff4GIbzFMx?e=9NYx2X)
 
 Welcome to my GitHub!  
-I'm Zanghyeoun Shim, currently pursuing a Bachelor's in Electrical and Computer Engineering at the University of Colorado at Boulder. 
+I'm Solomon Shim(심장현), majored in Electrical and Computer Engineering at the University of Colorado at Boulder. 
 
 ## 🚀 About Me
 
